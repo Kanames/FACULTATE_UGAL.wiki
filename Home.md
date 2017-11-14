@@ -1,0 +1,1 @@
+Welcome to the FACULTATE_UGAL wiki!
